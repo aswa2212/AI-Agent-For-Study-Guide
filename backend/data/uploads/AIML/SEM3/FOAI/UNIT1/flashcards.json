@@ -1,0 +1,45 @@
+{
+  "flashcards": [
+    {
+      "question": "What is an AI agent?",
+      "answer": "An AI agent perceives its environment through sensors and acts upon that environment using actuators to maximize a performance measure."
+    },
+    {
+      "question": "Explain the PEAS framework and its purpose.",
+      "answer": "PEAS stands for Performance Measure, Environment, Actuators, and Sensors. It helps define and analyze the task environment of an AI agent."
+    },
+    {
+      "question": "What is the agent function?",
+      "answer": "The agent function maps a sequence of percepts (the agent's history of observations) to an action."
+    },
+    {
+      "question": "Describe a Simple Reflex Agent.",
+      "answer": "A Simple Reflex Agent reacts directly to the current percept using condition-action rules, without maintaining any internal state or memory. It works best in fully observable environments."
+    },
+    {
+      "question": "How do Model-Based Reflex Agents handle partial observability?",
+      "answer": "Model-Based Reflex Agents maintain an internal model of the world, which they update with each new percept. This allows them to track aspects of the environment that aren't directly observable."
+    },
+    {
+      "question": "What is the primary difference between Goal-Based and Utility-Based Agents?",
+      "answer": "Goal-Based Agents have explicit objectives they try to achieve, while Utility-Based Agents choose actions to maximize their expected utility or desirability of states, allowing them to handle conflicting goals and uncertainty."
+    },
+    {
+      "question": "What are the key components of a Learning Agent?",
+      "answer": "A Learning Agent includes a learning element (to improve performance), a critic (to provide feedback), a problem generator (to suggest new actions), and a performance element (to choose actions)."
+    },
+    {
+      "question": "Give an example of an environment characteristic and its possible values.",
+      "answer": "Observable: Fully observable (the agent can perceive everything) or partially observable (the agent can only perceive some aspects)."
+    },
+    {
+      "question": "What is the role of actuators in an AI agent?",
+      "answer": "Actuators are used by the agent to perform actions on the environment. Examples include motors for movement, speakers for communication, or robotic arms for manipulation."
+    },
+    {
+      "question": "How do learning agents improve over time?",
+      "answer": "Learning agents improve performance by analyzing past experiences, receiving feedback, and adjusting their decision-making processes to better achieve their goals or maximize utility in similar situations in the future."
+    }
+  ],
+  "generated_at": "1761734113.838283"
+}

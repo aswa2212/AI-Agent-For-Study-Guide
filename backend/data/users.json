@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "email": "faculty@college.edu",
+      "password": "$2b$12$gCYdzNxnLHd7zhyGBkeJi.E0Yq4YkA2qCFngUtTXB4EHLajxNQ.L6",
+      "role": "faculty",
+      "name": "Dr. Ramesh Kumar"
+    },
+    {
+      "email": "student@college.edu",
+      "password": "$2b$12$Ef6Knbclbobb3K3qRvTfnOR2cjc09aoShYpvV8Cxqnb8/Mz0bcmOa",
+      "role": "student",
+      "name": "Priya Sharma",
+      "department": "Computer_Science",
+      "semester": "Semester_3"
+    }
+  ]
+}

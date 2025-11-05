@@ -1,0 +1,45 @@
+{
+  "flashcards": [
+    {
+      "question": "What is a List ADT?",
+      "answer": "An abstract data type that defines a collection of ordered elements, allowing users to interact with data without needing to understand the underlying implementation."
+    },
+    {
+      "question": "Explain the concept of 'ordered collection' in the context of List ADTs.",
+      "answer": "Elements in a list are arranged in a specific sequence, enabling retrieval of items based on their position or index."
+    },
+    {
+      "question": "Name four basic operations commonly associated with List ADTs.",
+      "answer": "Insertion, Deletion, Traversal, and Access."
+    },
+    {
+      "question": "What are the main differences between an Array List and a Linked List?",
+      "answer": "Array Lists use arrays for storage (fast access, fixed size), while Linked Lists use nodes and pointers (dynamic sizing, efficient operations)."
+    },
+    {
+      "question": "What is a Doubly Linked List and what advantage does it offer?",
+      "answer": "An extension of the linked list where nodes reference both next and previous nodes. It enables bidirectional traversal."
+    },
+    {
+      "question": "Describe two advantages of using a List ADT.",
+      "answer": "Flexibility (dynamic size adjustment) and Ease of Use (intuitive structure for programmers)."
+    },
+    {
+      "question": "What is a disadvantage of using a Linked List in terms of memory?",
+      "answer": "Linked lists need extra memory for pointers, making them less memory-efficient than array based lists."
+    },
+    {
+      "question": "Explain why access time can be a disadvantage in List ADTs.",
+      "answer": "Array lists offer constant-time access, while linked lists have linear access times, making linked lists slower for random access."
+    },
+    {
+      "question": "Give two examples of real-world applications of List ADTs.",
+      "answer": "Data Management (in databases or file systems) and User Interfaces (for managing menus or inventory systems)."
+    },
+    {
+      "question": "Why is understanding List ADT operations important for programmers?",
+      "answer": "It is key to effective programming and algorithm development as Lists are essential for managing ordered data efficiently in various programming scenarios."
+    }
+  ],
+  "generated_at": "1761735847.7397094"
+}

@@ -1,0 +1,45 @@
+{
+  "flashcards": [
+    {
+      "question": "What is Constructor Overloading in Java?",
+      "answer": "Constructor overloading is when a class has multiple constructors with different parameter lists (number or type of parameters)."
+    },
+    {
+      "question": "How does the Java compiler differentiate between overloaded constructors?",
+      "answer": "The compiler differentiates overloaded constructors by the number and type of parameters in their parameter lists."
+    },
+    {
+      "question": "What is Method Overloading in Java?",
+      "answer": "Method overloading is when a class has multiple methods with the same name but different parameter lists (number or type of parameters)."
+    },
+    {
+      "question": "What is a primary benefit of using method overloading?",
+      "answer": "Method overloading increases code readability when performing similar operations with methods of the same name but different parameters."
+    },
+    {
+      "question": "Explain 'recursion' in Java.",
+      "answer": "Recursion in Java is a process where a method calls itself continuously.  A recursive method is a method that calls itself."
+    },
+    {
+      "question": "What is a key requirement for a recursive method to avoid infinite loops?",
+      "answer": "A recursive method must have a base case (a condition that stops the recursion) to prevent an infinite loop."
+    },
+    {
+      "question": "What is Java Garbage Collection?",
+      "answer": "Java Garbage Collection is the automatic process of reclaiming runtime unused memory by destroying unreferenced objects."
+    },
+    {
+      "question": "What is the primary advantage of garbage collection in Java?",
+      "answer": "Garbage collection makes Java memory efficient by removing unreferenced objects and relieves the programmer from manual memory management."
+    },
+    {
+      "question": "What does the `gc()` method do in Java?",
+      "answer": "The `gc()` method suggests to the JVM to run the garbage collector.  It doesn't guarantee immediate garbage collection."
+    },
+    {
+      "question": "What are 'unreferenced objects' in the context of Java Garbage Collection?",
+      "answer": "Unreferenced objects are objects in memory that are no longer accessible by the program because no variables are pointing to them."
+    }
+  ],
+  "generated_at": "1761743371.8243535"
+}

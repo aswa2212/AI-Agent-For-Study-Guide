@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is ai agent ?",
+      "language": "English"
+    },
+    {
+      "role": "assistant",
+      "content": "Hey there! Based on the lecture, an AI agent is something that perceives its environment through sensors and then acts upon that environment using actuators to achieve rational decisions. A simple example of this is a human agent using their eyes and ears (sensors) to understand their surroundings and their hands and legs (actuators) to perform actions. Essentially, AI agents are designed to make the best decisions possible to maximize a specific performance measure. Keep up the great work!\n",
+      "language": "English"
+    }
+  ]
+}

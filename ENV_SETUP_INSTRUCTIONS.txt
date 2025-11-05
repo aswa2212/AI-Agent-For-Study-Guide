@@ -1,0 +1,289 @@
+================================================================================
+  AI STUDY GUIDE - ENVIRONMENT SETUP INSTRUCTIONS
+================================================================================
+
+STEP 1: GET GOOGLE GEMINI API KEY
+----------------------------------
+1. Open your browser and go to: https://makersuite.google.com/app/apikey
+2. Sign in with your Google account
+3. Click "Create API Key" button
+4. Copy the API key (it looks like: AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX)
+5. Keep this key safe - you'll need it in Step 3
+
+STEP 2: INSTALL REQUIRED SOFTWARE
+----------------------------------
+Make sure you have these installed:
+
+✓ Python 3.10 or higher
+  - Download from: https://www.python.org/downloads/
+  - During installation, CHECK "Add Python to PATH"
+  - Verify: Open Command Prompt and type: python --version
+
+✓ Node.js 18 or higher
+  - Download from: https://nodejs.org/
+  - Install the LTS (Long Term Support) version
+  - Verify: Open Command Prompt and type: node --version
+
+STEP 3: CREATE .ENV FILE
+-------------------------
+1. Navigate to the backend folder:
+   cd C:\Users\cheth\OneDrive\Desktop\hackathon\backend
+
+2. Create a new file called ".env" (note the dot at the start)
+   
+   On Windows Command Prompt:
+   type nul > .env
+
+   Or just create it manually in Notepad
+
+3. Open the .env file in Notepad and add these two lines:
+
+   GEMINI_API_KEY=paste_your_actual_api_key_here
+   JWT_SECRET=hackathon-secret-key-2024
+
+4. Replace "paste_your_actual_api_key_here" with your actual Gemini API key from Step 1
+
+5. Save and close the file
+
+IMPORTANT: Make sure there are NO spaces around the = sign!
+
+Example of correct .env file:
+-----------------------------
+GEMINI_API_KEY=AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+JWT_SECRET=hackathon-secret-key-2024
+-----------------------------
+
+STEP 4: SETUP BACKEND
+----------------------
+1. Open Command Prompt (cmd)
+
+2. Navigate to backend folder:
+   cd C:\Users\cheth\OneDrive\Desktop\hackathon\backend
+
+3. Create virtual environment:
+   python -m venv venv
+
+4. Activate virtual environment:
+   venv\Scripts\activate
+   
+   (You should see "(venv)" at the start of your command prompt)
+
+5. Install dependencies:
+   pip install -r requirements.txt
+   
+   (This will take 2-3 minutes)
+
+6. Verify installation:
+   python -c "import fastapi; print('FastAPI installed!')"
+
+STEP 5: SETUP FRONTEND
+-----------------------
+1. Open a NEW Command Prompt window (keep the backend one open)
+
+2. Navigate to frontend folder:
+   cd C:\Users\cheth\OneDrive\Desktop\hackathon\frontend
+
+3. Install dependencies:
+   npm install
+   
+   (This will take 3-5 minutes)
+
+4. Verify installation:
+   npm list react
+
+STEP 6: RUN THE APPLICATION
+----------------------------
+You need TWO Command Prompt windows open:
+
+WINDOW 1 - Backend:
+-------------------
+cd C:\Users\cheth\OneDrive\Desktop\hackathon\backend
+venv\Scripts\activate
+uvicorn main:app --reload --port 8000
+
+You should see:
+INFO:     Uvicorn running on http://127.0.0.1:8000
+INFO:     Application startup complete.
+
+WINDOW 2 - Frontend:
+--------------------
+cd C:\Users\cheth\OneDrive\Desktop\hackathon\frontend
+npm run dev
+
+You should see:
+VITE v5.x.x  ready in xxx ms
+➜  Local:   http://localhost:5173/
+
+STEP 7: ACCESS THE APPLICATION
+-------------------------------
+1. Open your web browser (Chrome, Firefox, or Edge)
+
+2. Go to: http://localhost:5173
+
+3. You should see the login page!
+
+4. Click "Faculty Demo" or "Student Demo" to auto-fill credentials
+
+5. Click "Sign In"
+
+DEMO ACCOUNTS
+-------------
+Faculty:
+  Email: faculty@college.edu
+  Password: faculty123
+
+Student:
+  Email: student@college.edu
+  Password: student123
+
+STEP 8: TEST THE APPLICATION
+-----------------------------
+As Faculty:
+1. Login with faculty credentials
+2. Fill in the upload form:
+   - Department: Computer_Science
+   - Semester: Semester_3
+   - Subject: Data_Structures
+   - Unit: Unit_1
+3. Upload any educational PDF (max 10MB)
+4. Wait 30-60 seconds for AI processing
+5. See success message!
+
+As Student:
+1. Login with student credentials
+2. Select the material you just uploaded
+3. View Summary tab
+4. Try Flashcards tab
+5. Try Chat tab with different languages!
+
+TROUBLESHOOTING
+---------------
+
+Problem: "GEMINI_API_KEY not found"
+Solution: 
+  - Check that .env file exists in backend folder
+  - Check that API key is correct (no spaces)
+  - Restart the backend server
+
+Problem: "Port 8000 already in use"
+Solution:
+  - Close any other programs using port 8000
+  - Or change port: uvicorn main:app --reload --port 8001
+
+Problem: "Module not found" error
+Solution:
+  - Make sure virtual environment is activated (you see "(venv)")
+  - Run: pip install -r requirements.txt again
+
+Problem: "npm install" fails
+Solution:
+  - Delete node_modules folder
+  - Delete package-lock.json file
+  - Run: npm install again
+
+Problem: PDF upload fails
+Solution:
+  - Use a text-based PDF (not scanned images)
+  - Make sure PDF is not password-protected
+  - Check file size is under 10MB
+
+Problem: Chat not responding
+Solution:
+  - Check your Gemini API key is valid
+  - Check you haven't exceeded API quota
+  - Check internet connection
+
+USEFUL COMMANDS
+---------------
+
+Stop the servers:
+  - Press Ctrl+C in each Command Prompt window
+
+Restart backend:
+  - Press Ctrl+C
+  - Press Up Arrow to get previous command
+  - Press Enter
+
+Restart frontend:
+  - Press Ctrl+C
+  - Press Up Arrow to get previous command
+  - Press Enter
+
+Check if backend is running:
+  - Open browser: http://localhost:8000/docs
+  - You should see API documentation
+
+Check if frontend is running:
+  - Open browser: http://localhost:5173
+  - You should see login page
+
+QUICK START SCRIPTS
+-------------------
+For easier startup, you can use the batch files:
+
+1. Double-click: start-backend.bat
+2. Double-click: start-frontend.bat
+
+These will automatically set up and run the servers!
+
+IMPORTANT URLS
+--------------
+Frontend:        http://localhost:5173
+Backend API:     http://localhost:8000
+API Docs:        http://localhost:8000/docs
+Test AI:         http://localhost:8000/api/test-ai
+
+FILE LOCATIONS
+--------------
+Backend code:    C:\Users\cheth\OneDrive\Desktop\hackathon\backend\
+Frontend code:   C:\Users\cheth\OneDrive\Desktop\hackathon\frontend\
+User data:       C:\Users\cheth\OneDrive\Desktop\hackathon\backend\data\
+Uploaded PDFs:   C:\Users\cheth\OneDrive\Desktop\hackathon\backend\data\uploads\
+
+GETTING HELP
+------------
+1. Check QUICK_REFERENCE.md for common issues
+2. Check TESTING_CHECKLIST.md for testing steps
+3. Check README.md for project overview
+4. Check backend terminal for error messages
+5. Check browser console (F12) for frontend errors
+
+BEFORE DEMO
+-----------
+□ Backend running without errors
+□ Frontend running without errors
+□ Can login with both accounts
+□ Can upload a PDF successfully
+□ Can view generated materials
+□ Can chat in multiple languages
+□ Have a backup PDF ready
+□ Internet connection is stable
+
+DEMO TIPS
+---------
+1. Test everything 30 minutes before demo
+2. Have screenshots as backup
+3. Close unnecessary browser tabs
+4. Clear browser cache if needed
+5. Have your API key ready (in case you need to reset)
+
+CONTACT & RESOURCES
+-------------------
+Gemini API:      https://makersuite.google.com/app/apikey
+Python Docs:     https://docs.python.org/3/
+Node.js Docs:    https://nodejs.org/docs/
+FastAPI Docs:    https://fastapi.tiangolo.com/
+React Docs:      https://react.dev/
+
+================================================================================
+  GOOD LUCK WITH YOUR HACKATHON! 🚀
+================================================================================
+
+Remember:
+- Test early and often
+- Keep both terminals open
+- Save your API key safely
+- Practice your demo
+- Stay calm and confident
+
+You've got this! 💪

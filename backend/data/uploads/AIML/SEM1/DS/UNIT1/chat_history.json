@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "what is adt",
+      "language": "English"
+    },
+    {
+      "role": "assistant",
+      "content": "An ADT, or Abstract Data Type, is an abstract concept that defines a collection of ordered elements. It lets you interact with data without needing to know the underlying implementation. Think of it like a car: you know how to drive it (the ADT operations), but you don't need to know exactly how the engine works. List ADTs are useful because they allow you to store and manipulate ordered collections of data in a flexible and organized way.\n",
+      "language": "English"
+    }
+  ]
+}
